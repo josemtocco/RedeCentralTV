@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_update": "2026-12-21T17:25:01.459988+00:00",
+  "last_update": "2026-12-22T00:11:17.221019+00:00",
   "channels": {
     "34": {
       "id": "34",
@@ -12,11 +12,11 @@
       "category_slug": "nacional",
       "city": "São Paulo",
       "state": "SP",
-      "channel_number": 2,
+      "channel_number": 1,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "35": {
       "id": "35",
@@ -28,11 +28,11 @@
       "category_slug": "entretenimento",
       "city": "Curitiba",
       "state": "PR",
-      "channel_number": 3,
+      "channel_number": 2,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "133": {
       "id": "133",
@@ -44,11 +44,11 @@
       "category_slug": "regional",
       "city": "Cianorte",
       "state": "PR",
-      "channel_number": 4,
+      "channel_number": 3,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "364": {
       "id": "364",
@@ -60,11 +60,11 @@
       "category_slug": "cultura",
       "city": "Curitiba",
       "state": "PR",
-      "channel_number": 5,
+      "channel_number": 4,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "265": {
       "id": "265",
@@ -79,8 +79,8 @@
       "channel_number": 6,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "67": {
       "id": "67",
@@ -92,11 +92,11 @@
       "category_slug": "regional",
       "city": "Paranaguá",
       "state": "PR",
-      "channel_number": 7,
+      "channel_number": 22,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "299": {
       "id": "299",
@@ -108,11 +108,11 @@
       "category_slug": "regional",
       "city": "Curitiba",
       "state": "PR",
-      "channel_number": 13,
+      "channel_number": 8,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "266": {
       "id": "266",
@@ -124,11 +124,11 @@
       "category_slug": "nacional",
       "city": "São Paulo",
       "state": "SP",
-      "channel_number": 202,
-      "fail_count": 1,
+      "channel_number": 11,
+      "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:12:38.975543+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "166": {
       "id": "166",
@@ -141,9 +141,9 @@
       "city": "Curitiba",
       "state": "PR",
       "channel_number": 301,
-      "fail_count": 2,
+      "fail_count": 3,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
       "last_ok": null
     },
     "199": {
@@ -157,9 +157,9 @@
       "city": "Americana",
       "state": "SP",
       "channel_number": 302,
-      "fail_count": 2,
+      "fail_count": 3,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
       "last_ok": null
     },
     "397": {
@@ -175,8 +175,8 @@
       "channel_number": 303,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "398": {
       "id": "398",
@@ -191,8 +191,8 @@
       "channel_number": 304,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "430": {
       "id": "430",
@@ -204,11 +204,11 @@
       "category_slug": "noticias",
       "city": "São Paulo",
       "state": "SP",
-      "channel_number": 305,
+      "channel_number": 14,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "431": {
       "id": "431",
@@ -223,8 +223,8 @@
       "channel_number": 306,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "432": {
       "id": "432",
@@ -239,8 +239,8 @@
       "channel_number": 307,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "433": {
       "id": "433",
@@ -252,11 +252,11 @@
       "category_slug": "nacional",
       "city": "São Paulo",
       "state": "SP",
-      "channel_number": 308,
+      "channel_number": 13,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "435": {
       "id": "435",
@@ -271,8 +271,8 @@
       "channel_number": 310,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "436": {
       "id": "436",
@@ -284,11 +284,11 @@
       "category_slug": "cultura",
       "city": "Belo Horizonte",
       "state": "MG",
-      "channel_number": 311,
+      "channel_number": 17,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "437": {
       "id": "437",
@@ -303,8 +303,8 @@
       "channel_number": 312,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "438": {
       "id": "438",
@@ -316,11 +316,11 @@
       "category_slug": "regional",
       "city": "João Pessoa",
       "state": "PB",
-      "channel_number": 313,
+      "channel_number": 16,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "439": {
       "id": "439",
@@ -332,11 +332,11 @@
       "category_slug": "nacional",
       "city": "Brasília",
       "state": "DF",
-      "channel_number": 314,
+      "channel_number": 19,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "441": {
       "id": "441",
@@ -351,8 +351,8 @@
       "channel_number": 316,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "442": {
       "id": "442",
@@ -367,8 +367,8 @@
       "channel_number": 317,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "443": {
       "id": "443",
@@ -380,11 +380,11 @@
       "category_slug": "entretenimento",
       "city": "",
       "state": "SP",
-      "channel_number": 318,
+      "channel_number": 15,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "444": {
       "id": "444",
@@ -399,8 +399,8 @@
       "channel_number": 319,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "445": {
       "id": "445",
@@ -415,8 +415,8 @@
       "channel_number": 320,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "446": {
       "id": "446",
@@ -428,11 +428,11 @@
       "category_slug": "noticias",
       "city": "Brasília",
       "state": "DF",
-      "channel_number": 321,
+      "channel_number": 18,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "447": {
       "id": "447",
@@ -444,11 +444,11 @@
       "category_slug": "cultura",
       "city": "Brasília",
       "state": "DF",
-      "channel_number": 322,
+      "channel_number": 10,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "448": {
       "id": "448",
@@ -463,8 +463,8 @@
       "channel_number": 323,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "449": {
       "id": "449",
@@ -479,8 +479,8 @@
       "channel_number": 324,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "450": {
       "id": "450",
@@ -495,8 +495,8 @@
       "channel_number": 325,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "451": {
       "id": "451",
@@ -511,8 +511,8 @@
       "channel_number": 326,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "452": {
       "id": "452",
@@ -527,8 +527,8 @@
       "channel_number": 327,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "453": {
       "id": "453",
@@ -543,8 +543,8 @@
       "channel_number": 328,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "454": {
       "id": "454",
@@ -559,8 +559,8 @@
       "channel_number": 329,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "455": {
       "id": "455",
@@ -575,8 +575,8 @@
       "channel_number": 330,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "456": {
       "id": "456",
@@ -591,8 +591,8 @@
       "channel_number": 331,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "457": {
       "id": "457",
@@ -607,8 +607,8 @@
       "channel_number": 332,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "458": {
       "id": "458",
@@ -623,8 +623,8 @@
       "channel_number": 333,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "459": {
       "id": "459",
@@ -639,8 +639,8 @@
       "channel_number": 334,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "460": {
       "id": "460",
@@ -655,8 +655,8 @@
       "channel_number": 335,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "461": {
       "id": "461",
@@ -669,9 +669,9 @@
       "city": "Santa Cruz do Sul",
       "state": "RS",
       "channel_number": 336,
-      "fail_count": 2,
+      "fail_count": 3,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
       "last_ok": null
     },
     "462": {
@@ -684,11 +684,11 @@
       "category_slug": "cultura",
       "city": "São Paulo",
       "state": "SP",
-      "channel_number": 337,
+      "channel_number": 9,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "463": {
       "id": "463",
@@ -703,8 +703,8 @@
       "channel_number": 338,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "464": {
       "id": "464",
@@ -719,8 +719,8 @@
       "channel_number": 339,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "465": {
       "id": "465",
@@ -735,8 +735,8 @@
       "channel_number": 340,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "466": {
       "id": "466",
@@ -751,8 +751,8 @@
       "channel_number": 341,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "467": {
       "id": "467",
@@ -767,8 +767,8 @@
       "channel_number": 342,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "468": {
       "id": "468",
@@ -783,8 +783,8 @@
       "channel_number": 343,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "469": {
       "id": "469",
@@ -799,8 +799,8 @@
       "channel_number": 344,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "470": {
       "id": "470",
@@ -815,8 +815,8 @@
       "channel_number": 345,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "471": {
       "id": "471",
@@ -831,8 +831,8 @@
       "channel_number": 346,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "472": {
       "id": "472",
@@ -847,8 +847,8 @@
       "channel_number": 347,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "473": {
       "id": "473",
@@ -863,8 +863,8 @@
       "channel_number": 348,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "474": {
       "id": "474",
@@ -879,8 +879,8 @@
       "channel_number": 349,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "475": {
       "id": "475",
@@ -895,8 +895,8 @@
       "channel_number": 350,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "476": {
       "id": "476",
@@ -911,8 +911,8 @@
       "channel_number": 351,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "477": {
       "id": "477",
@@ -924,11 +924,11 @@
       "category_slug": "regional",
       "city": "Cascavel",
       "state": "PR",
-      "channel_number": 352,
+      "channel_number": 7,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "478": {
       "id": "478",
@@ -940,11 +940,11 @@
       "category_slug": "regional",
       "city": "Londrina",
       "state": "PR",
-      "channel_number": 353,
+      "channel_number": 20,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "479": {
       "id": "479",
@@ -959,8 +959,8 @@
       "channel_number": 354,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "480": {
       "id": "480",
@@ -975,8 +975,8 @@
       "channel_number": 355,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "481": {
       "id": "481",
@@ -991,8 +991,8 @@
       "channel_number": 356,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "482": {
       "id": "482",
@@ -1004,11 +1004,11 @@
       "category_slug": "regional",
       "city": "Teresina",
       "state": "PI",
-      "channel_number": 357,
+      "channel_number": 21,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "483": {
       "id": "483",
@@ -1023,8 +1023,8 @@
       "channel_number": 358,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "484": {
       "id": "484",
@@ -1039,8 +1039,8 @@
       "channel_number": 359,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "485": {
       "id": "485",
@@ -1055,8 +1055,8 @@
       "channel_number": 360,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "486": {
       "id": "486",
@@ -1071,8 +1071,8 @@
       "channel_number": 361,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "487": {
       "id": "487",
@@ -1087,8 +1087,8 @@
       "channel_number": 362,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "488": {
       "id": "488",
@@ -1103,8 +1103,8 @@
       "channel_number": 363,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "489": {
       "id": "489",
@@ -1119,8 +1119,8 @@
       "channel_number": 364,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     },
     "490": {
       "id": "490",
@@ -1135,8 +1135,24 @@
       "channel_number": 365,
       "fail_count": 0,
       "first_seen": "2026-12-21T17:12:38.975543+00:00",
-      "last_seen": "2026-12-21T17:25:01.459988+00:00",
-      "last_ok": "2026-12-21T17:25:01.459988+00:00"
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
+    },
+    "491": {
+      "id": "491",
+      "name": "RCTV Brasil",
+      "slug": "rctv-brasil",
+      "logo": "data:image/webp;base64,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",
+      "stream_url": "https://cdn.mbcbrasil.tv.br/rctv_web/index.m3u8",
+      "category": "Entretenimento",
+      "category_slug": "entretenimento",
+      "city": "Curitiba",
+      "state": "PR",
+      "channel_number": 5,
+      "fail_count": 0,
+      "first_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_seen": "2026-12-22T00:11:17.221019+00:00",
+      "last_ok": "2026-12-22T00:11:17.221019+00:00"
     }
   }
 }
