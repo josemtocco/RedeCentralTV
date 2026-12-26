@@ -102,8 +102,6 @@ https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="centraltv.446" tvg-name="Canal Gov" tvg-logo="https://redecentraltv.com.br/media/channel-logos/446-bed7bdd01a6c8196.png" group-title="Notícias e Jornalismo",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="centraltv.444" tvg-name="TV ALBA" tvg-logo="https://redecentraltv.com.br/media/channel-logos/444-e5ce7a02bcc078c3.webp" group-title="Notícias e Jornalismo",TV ALBA
-https://live.mediastreaming.com.br/alba/cdn.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.450" tvg-name="TV Assembleia Legislativa de Goiás" tvg-logo="https://redecentraltv.com.br/media/channel-logos/450-ad233e5e7817b3f6.png" group-title="Notícias e Jornalismo",TV Assembleia Legislativa de Goiás
 https://f-cdn.zoeweb.tv/alegolive/ngrp:alegolive_all/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.460" tvg-name="TV Assembleia RN" tvg-logo="https://redecentraltv.com.br/media/channel-logos/460-705dc91b7acb9969.png" group-title="Notícias e Jornalismo",TV Assembleia RN
@@ -152,8 +150,6 @@ https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8
 https://df1.cdnsimba.com.br/bpk-tv/Df1_TVEVCTB2_HLS/hls/master.m3u8
 #EXTINF:-1 tvg-id="centraltv.451" tvg-name="Rede Super" tvg-logo="https://redecentraltv.com.br/media/channel-logos/451-9d39d56d2ae3517f.png" group-title="Religiosos",Rede Super
 https://tv02.zas.media:1936/redesuper/redesuper/playlist.m3u8
-#EXTINF:-1 tvg-id="centraltv.459" tvg-name="Boas Novas" tvg-logo="https://redecentraltv.com.br/media/channel-logos/459-e5202f6a2be32f29.png" group-title="Religiosos",Boas Novas
-https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.463" tvg-name="TV Novo Tempo" tvg-logo="https://redecentraltv.com.br/media/channel-logos/463-173dab0beb3ac591.png" group-title="Religiosos",TV Novo Tempo
 https://streamtv.novotempo.com/CDN-TV-PT/smil:tvnovotempo.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.500" tvg-name="Rede Século 21" tvg-logo="https://redecentraltv.com.br/media/channel-logos/authorized-20261223-rede-seculo-21-ac6d27eb6e9c41bb.png" group-title="Religiosos",Rede Século 21
