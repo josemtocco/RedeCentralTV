@@ -102,6 +102,8 @@ https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="centraltv.446" tvg-name="Canal Gov" tvg-logo="https://redecentraltv.com.br/media/channel-logos/446-bed7bdd01a6c8196.png" group-title="Notícias e Jornalismo",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="centraltv.450" tvg-name="TV Assembleia Legislativa de Goiás" tvg-logo="https://redecentraltv.com.br/media/channel-logos/450-ad233e5e7817b3f6.png" group-title="Notícias e Jornalismo",TV Assembleia Legislativa de Goiás
+https://f-cdn.zoeweb.tv/alegolive/ngrp:alegolive_all/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.460" tvg-name="TV Assembleia RN" tvg-logo="https://redecentraltv.com.br/media/channel-logos/460-705dc91b7acb9969.png" group-title="Notícias e Jornalismo",TV Assembleia RN
 https://video01.logicahost.com.br/assembleiarn/assembleiarn/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.364" tvg-name="TV Profissão" tvg-logo="https://redecentraltv.com.br/media/channel-logos/364-1cabd1aaa8122fb6.webp" group-title="Cultura e Educação",TV Profissão
