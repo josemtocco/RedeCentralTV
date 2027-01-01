@@ -44,8 +44,6 @@ https://video07.logicahost.com.br/rsnews01/rsnews01/playlist.m3u8
 https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.464" tvg-name="TV Candidés" tvg-logo="https://redecentraltv.com.br/media/channel-logos/464-5d5b9ebed670c705.png" group-title="Regional",TV Candidés
 https://cdn.live.br1.jmvstream.com/w/LVW-8067/ngrp:LVW8067_ZffQjxn7UC_all/playlist.m3u8
-#EXTINF:-1 tvg-id="centraltv.465" tvg-name="TV Poços" tvg-logo="https://redecentraltv.com.br/media/channel-logos/465-4eef6abe6e4c9d90.webp" group-title="Regional",TV Poços
-https://video01.logicahost.com.br/tvpocos/tvpocos/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.466" tvg-name="TV Plan" tvg-logo="https://redecentraltv.com.br/media/channel-logos/466-1b779b781360e9f5.png" group-title="Regional",TV Plan
 https://live.cdn.upx.com/723b/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.468" tvg-name="TV Aberta SP" tvg-logo="https://redecentraltv.com.br/media/channel-logos/468-a8b7f346d283cd6d.png" group-title="Regional",TV Aberta SP
@@ -104,8 +102,6 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="centraltv.444" tvg-name="TV ALBA" tvg-logo="https://redecentraltv.com.br/media/channel-logos/444-e5ce7a02bcc078c3.webp" group-title="Notícias e Jornalismo",TV ALBA
 https://live.mediastreaming.com.br/alba/cdn.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="centraltv.450" tvg-name="TV Assembleia Legislativa de Goiás" tvg-logo="https://redecentraltv.com.br/media/channel-logos/450-ad233e5e7817b3f6.png" group-title="Notícias e Jornalismo",TV Assembleia Legislativa de Goiás
-https://f-cdn.zoeweb.tv/alegolive/ngrp:alegolive_all/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.460" tvg-name="TV Assembleia RN" tvg-logo="https://redecentraltv.com.br/media/channel-logos/460-705dc91b7acb9969.png" group-title="Notícias e Jornalismo",TV Assembleia RN
 https://video01.logicahost.com.br/assembleiarn/assembleiarn/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.364" tvg-name="TV Profissão" tvg-logo="https://redecentraltv.com.br/media/channel-logos/364-1cabd1aaa8122fb6.webp" group-title="Cultura e Educação",TV Profissão
