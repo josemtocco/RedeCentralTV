@@ -28,6 +28,8 @@ https://Stmv1.transmissaodigital.com/tarobalondrina/tarobalondrina/playlist.m3u8
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="centraltv.67" tvg-name="TVCI" tvg-logo="https://redecentraltv.com.br/media/channel-logos/67-6fefc3b4792029cf.webp" group-title="Regional",TVCI
 https://cpbr.appflux.com.br:2000/hls/tvcilive/tvcilive.m3u8
+#EXTINF:-1 tvg-id="centraltv.166" tvg-name="CNT Curitiba" tvg-logo="https://redecentraltv.com.br/media/channel-logos/166-5abe42896148fddb.webp" group-title="Regional",CNT Curitiba
+https://geo.dailymotion.com/player/x1jea4.html?video=x9zdts8
 #EXTINF:-1 tvg-id="centraltv.397" tvg-name="Adesso Tv" tvg-logo="https://redecentraltv.com.br/media/channel-logos/397-d7638c0f9f3cebfa.webp" group-title="Regional",Adesso Tv
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.398" tvg-name="Bem+TV" tvg-logo="https://redecentraltv.com.br/media/channel-logos/398-96bf2cdc72f179ff.webp" group-title="Regional",Bem+TV
@@ -156,5 +158,7 @@ https://streamtv.novotempo.com/CDN-TV-PT/smil:tvnovotempo.smil/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8
 #EXTINF:-1 tvg-id="centraltv.501" tvg-name="Canal Rural" tvg-logo="https://redecentraltv.com.br/media/channel-logos/authorized-20261223-canal-rural-ba7f292436a880e9.png" group-title="Agronegócio",Canal Rural
 https://isaocorp.cloudecast.com/canalrural/index.m3u8
+#EXTINF:-1 tvg-id="centraltv.199" tvg-name="CNT São Paulo" tvg-logo="https://redecentraltv.com.br/media/channel-logos/199-5abe42896148fddb.webp" group-title="Outros",CNT São Paulo
+https://geo.dailymotion.com/player/x1jea4.html?video=x9zdz6o
 #EXTINF:-1 tvg-id="centraltv.432" tvg-name="TV+Pet" tvg-logo="https://redecentraltv.com.br/media/channel-logos/432-2d809eca37abe1e0.webp" group-title="Outros",TV+Pet
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
